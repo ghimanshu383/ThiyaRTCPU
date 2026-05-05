@@ -1,0 +1,3 @@
+D:/thiya3d/cmake-build-debug/CMakeFiles/THIYA3D.dir
+D:/thiya3d/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/thiya3d/cmake-build-debug/CMakeFiles/rebuild_cache.dir
